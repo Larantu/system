@@ -1,7 +1,7 @@
 # Python Console OS
 
 > [!NOTE]
-> I built this project in middle school while teaching myself Python. Some parts of the code are messy, some design choices are questionable, and there are probably a few bugs lurking around. Despite that, this was my first attempt at creating a larger multi-file application, and I'm proud of how much I learned from it.
+> THIS PROJECT IS NOT FINISHED AND I DO NOT HAVE INTENT TO CONTINUE THIS. I built this project in middle school while teaching myself Python. Some parts of the code are messy, some design choices are questionable, and there are probably a few bugs lurking around. Despite that, this was my first attempt at creating a larger multi-file application, and I'm proud of how much I learned from it.
 
 A console-based operating system simulator written in Python.
 
